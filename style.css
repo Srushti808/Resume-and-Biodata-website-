@@ -1,13 +1,13 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #f0f4f8;
+    background-color: mediumpurple;
     color: #333;
 }
 
 header {
-    background-color: #123456;
-    color: white;
+    background-color: Indiared;
+    color: white
     text-align: center;
     padding: 25px;
 }
