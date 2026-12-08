@@ -13,24 +13,24 @@ header {
 }
 
 nav {
-    background-color: #222;
+    background-color: lightseagreen;
     text-align: center;
     padding: 15px;
 }
 
 nav a {
-    color: white;
+    color: seagreen;
     text-decoration: none;
     margin: 15px;
     font-size: 18px;
 }
 
 nav a:hover {
-    color: yellow;
+    color: red;
 }
 
 .container {
-    background-color: white;
+    background-color: lightgray;
     margin: 30px auto;
     padding: 25px;
     width: 80%;
@@ -39,8 +39,8 @@ nav a:hover {
 }
 
 h2 {
-    color: #123456;
-    border-bottom: 2px solid #123456;
+    color: lightcoral;
+    border-bottom: 2px solid yellow;
     padding-bottom: 5px;
 }
 
@@ -61,7 +61,7 @@ th {
 }
 
 button {
-    background-color: #123456;
+    background-color: orange;
     color: white;
     padding: 10px 20px;
     border: none;
@@ -74,7 +74,7 @@ button:hover {
 }
 
 footer {
-    background-color: #123456;
+    background-color:darkcyan;
     color: white;
     text-align: center;
     padding: 15px;
@@ -93,7 +93,7 @@ footer {
     }
 }
 .dark-mode {
-    background-color: #222;
+    background-color: lightseagreen;
     color: white;
 }
 
